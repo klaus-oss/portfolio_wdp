@@ -306,7 +306,6 @@ a {
     content: "";
 }
 
-.panel-label,
 .panel-caption,
 .panel-monogram,
 .panel-rule {
@@ -314,12 +313,6 @@ a {
     z-index: 1;
 }
 
-.panel-label {
-    margin: 0;
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-}
 
 .panel-monogram {
     margin: auto 0;
