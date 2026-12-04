@@ -5,16 +5,18 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta
             name="description"
-            content="Klaus's personal portfolio website."
+            content="Klaus's developer portfolio featuring web and Python projects."
         >
-        <title>Klaus | Portfolio</title>
+        <title>Klaus — Developer Portfolio</title>
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
     </head>
     <body>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+
         <header class="site-header">
             <div class="container nav-wrapper">
-                <a class="logo" href="#home" aria-label="Klaus home">Klaus<span>.</span></a>
+                <a class="logo" href="#home" aria-label="Klaus home">K<span>.</span></a>
 
                 <button
                     class="nav-toggle"
@@ -28,152 +30,279 @@
 
                 <nav class="site-nav" id="site-nav" aria-label="Main navigation">
                     <ul>
-                        <li><a class="nav-link active" href="#home">Home</a></li>
+                        <li><a class="nav-link active" href="#home" aria-current="page">Home</a></li>
                         <li><a class="nav-link" href="#about">About</a></li>
                         <li><a class="nav-link" href="#projects">Projects</a></li>
                         <li><a class="nav-link" href="#contact">Contact</a></li>
+                        <li>
+                            <a
+                                class="github-nav-link"
+                                href="https://github.com/klaus-oss"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                GitHub <span aria-hidden="true">↗</span>
+                            </a>
+                        </li>
                     </ul>
                 </nav>
             </div>
         </header>
 
-        <main>
-            <section class="hero" id="home">
-                <div class="container hero-content">
-                    <p class="eyebrow">Hello, I am</p>
-                    <h1>Klaus.</h1>
-                    <p class="hero-text">
-                        A beginner web developer who enjoys building simple,
-                        useful, and responsive websites.
-                    </p>
-                    <div class="hero-actions">
-                        <a class="button" href="#projects">View my work</a>
-                        <a class="button button-secondary" href="#contact">Contact me</a>
-                    </div>
-                </div>
-            </section>
+        <main id="main-content">
+            <section class="hero" id="home" aria-labelledby="hero-title">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Developer portfolio · 2026</p>
+                        <h1 id="hero-title">Building useful <span>digital products.</span></h1>
+                        <p class="hero-intro">
+                            I am Klaus, a developer creating clear web interfaces and
+                            practical software projects with HTML, CSS, JavaScript, and Python.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#projects">
+                                Explore projects <span aria-hidden="true">↓</span>
+                            </a>
+                            <a
+                                class="text-link"
+                                href="https://github.com/klaus-oss"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                Visit GitHub <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
 
-            <section class="section" id="about">
-                <div class="container about-grid">
-                    <div>
-                        <p class="section-label">About me</p>
-                        <h2>Building clean websites, one project at a time.</h2>
-                    </div>
-                    <div class="about-content">
-                        <p>
-                            I am learning front-end development and creating projects
-                            with HTML, CSS, and JavaScript. I focus on understandable
-                            code, responsive layouts, and good user experiences.
-                        </p>
-                        <p>
-                            When I am not coding, I enjoy exploring new tools and
-                            improving my web development skills.
-                        </p>
-                        <h3>Skills</h3>
-                        <ul class="skill-list">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>JavaScript</li>
-                            <li>Responsive Design</li>
+                        <ul class="hero-facts" aria-label="Portfolio summary">
+                            <li>
+                                <strong>06</strong>
+                                <span>Public repositories</span>
+                            </li>
+                            <li>
+                                <strong>HTML / Python</strong>
+                                <span>Core project technologies</span>
+                            </li>
                         </ul>
                     </div>
-                </div>
-            </section>
 
-            <section class="section projects-section" id="projects">
-                <div class="container">
-                    <p class="section-label">Projects</p>
-                    <h2>A few things I have built.</h2>
-
-                    <div class="project-grid">
-                        <article class="project-card">
-                            <p class="project-number">01</p>
-                            <h3>Personal Landing Page</h3>
-                            <p>
-                                A responsive landing page with a</h3></p> simple call to action
-                                and clear content sections.
-                            </p>
-                            <p class="project-tools">HTML · CSS</p>
-                            <a
-                                class="project-link"
-                                href="https://github.com/klaus-oss"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                View GitHub
-                            </a>
-                        </article>
-
-                        <article class="project-card">
-                            <p class="project-number">02</p>
-                            <h3>Task List</</h3>h3>
-                            <p></p>
-                                A small task manager that lets users add and remove
-                                items in the browser.
-                            </p>
-                            <p class="project-tools">HTML · CSS · JavaScript</p>
-                            <a
-                                class="project-link"
-                                href="https://github.com/klaus-oss"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                View GitHub
-                            </a>
-                        </article>
-
-                        <article class="project-card">
-                            <p class="project-number">03</p>
-                            <h3></h3>Portfolio Website</h3>
-                            <p>
-                                This personal portfolio website, built from</p> scratch with
-                                basic web technologies.
-                            </p>
-                            <p class="project-tools">HTML · CSS · JavaScript</p>
-                            <a
-                                class="project-link"
-                                href="https://github.com/klaus-oss/portfolio_wdp"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                View GitHub
-                            </a>
-                        </article>
+                    <div class="hero-panel" aria-hidden="true">
+                        <p class="panel-label">KLAUS / 06</p>
+                        <p class="panel-monogram">K<span>.</span></p>
+                        <div class="panel-rule"></div>
+                        <p class="panel-caption">Simple ideas.<br>Thoughtful execution.</p>
                     </div>
                 </div>
             </section>
 
-            <section class="section contact-section" id="contact">
-                <div class="container contact-grid">
-                    <div>
-                        <p class="</div>section-label">Contact</p>
-                        <h2>Let us work</h2> together.</h2>
+            <section class="section about-section" id="about" aria-labelledby="about-title">
+                <div class="container about-grid">
+                    <div class="section-heading">
+                        <p class="eyebrow">About</p>
+                        <h2 id="about-title">Focused on work that is clear, useful, and easy to use.</h2>
+                    </div>
+
+                    <div class="about-content">
                         <p>
-                            Send a</p> message if you have a project, an idea, or simply
-                            want to connect.
+                            I build web experiences and software projects from the ground up.
+                            My approach is straightforward: keep the interface focused, make the
+                            code understandable, and solve the problem in front of the user.
+                        </p>
+                        <p>
+                            My current work combines responsive front-end development with Python
+                            applications that manage real workflows and data.
+                        </p>
+
+                        <dl class="about-list">
+                            <div>
+                                <dt>Front end</dt>
+                                <dd>HTML, CSS, JavaScript</dd>
+                            </div>
+                            <div>
+                                <dt>Applications</dt>
+                                <dd>Python, local web interfaces</dd>
+                            </div>
+                            <div>
+                                <dt>Approach</dt>
+                                <dd>Responsive, practical, and maintainable</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+                <div class="container">
+                    <div class="projects-heading">
+                        <div class="section-heading">
+                            <p class="eyebrow">Selected work</p>
+                            <h2 id="projects-title">Projects from my GitHub.</h2>
+                        </div>
+                        <p class="projects-intro">
+                            Every project below links directly to its own public repository.
                         </p>
                     </div>
 
-                    <form class="contact-form" id="contact-form">
-                        <label for="name">Name</label>
-                        <input id="name" name="name" type="text" required>
+                    <div class="project-grid">
+                        <article class="project-card project-card-featured">
+                            <div class="project-card-top">
+                                <p class="project-index">01 / 06</p>
+                                <p class="project-language">HTML · Supabase</p>
+                            </div>
+                            <h3>ARCH-MAT</h3>
+                            <p>
+                                A material-ordering platform for approved members, with an
+                                admin workflow to verify and track orders.
+                            </p>
+                            <div class="project-footer">
+                                <span>Material ordering platform</span>
+                                <a
+                                    href="https://github.com/klaus-oss/tomarchmathrialordering"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
 
-                        <label for="email">Email</label>
-                        <input id="email" name="email" type="email" required>
+                        <article class="project-card">
+                            <div class="project-card-top">
+                                <p class="project-index">02 / 06</p>
+                                <p class="project-language">Python · Web</p>
+                            </div>
+                            <h3>MEDSYS Web</h3>
+                            <p>
+                                A hospital queue and patient-record system with a local
+                                Python web interface.
+                            </p>
+                            <div class="project-footer">
+                                <span>Healthcare workflow</span>
+                                <a
+                                    href="https://github.com/klaus-oss/medsysa-fullwebsite"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
 
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <article class="project-card">
+                            <div class="project-card-top">
+                                <p class="project-index">03 / 06</p>
+                                <p class="project-language">Python · CLI</p>
+                            </div>
+                            <h3>MEDSYS Queue</h3>
+                            <p>
+                                A command-line patient-record and hospital-queue system for
+                                managing active patient flows.
+                            </p>
+                            <div class="project-footer">
+                                <span>Healthcare workflow</span>
+                                <a
+                                    href="https://github.com/klaus-oss/medsys"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
 
-                        <button class="button" type="submit">Send message</button>
-                        <p class="form-message" id="form-message" role="status"></p>
-                    </form>
+                        <article class="project-card">
+                            <div class="project-card-top">
+                                <p class="project-index">04 / 06</p>
+                                <p class="project-language">HTML · CSS · JavaScript</p>
+                            </div>
+                            <h3>Besfact Architecture</h3>
+                            <p>
+                                A multi-page architecture portfolio website built with plain
+                                HTML, CSS, and JavaScript.
+                            </p>
+                            <div class="project-footer">
+                                <span>Architecture portfolio</span>
+                                <a
+                                    href="https://github.com/klaus-oss/arch-web"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-top">
+                                <p class="project-index">05 / 06</p>
+                                <p class="project-language">HTML</p>
+                            </div>
+                            <h3>Log</h3>
+                            <p>
+                                A public static HTML website project. Explore the source code
+                                and implementation in its repository.
+                            </p>
+                            <div class="project-footer">
+                                <span>Static website</span>
+                                <a
+                                    href="https://github.com/klaus-oss/log"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-top">
+                                <p class="project-index">06 / 06</p>
+                                <p class="project-language">HTML · CSS · JavaScript</p>
+                            </div>
+                            <h3>Developer Portfolio</h3>
+                            <p>
+                                This responsive portfolio site, designed and built with plain
+                                web technologies.
+                            </p>
+                            <div class="project-footer">
+                                <span>Personal portfolio</span>
+                                <a
+                                    href="https://github.com/klaus-oss/portfolio_wdp"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    View repository <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+                <div class="container contact-card">
+                    <div>
+                        <p class="eyebrow">Contact</p>
+                        <h2 id="contact-title">Let us build something useful.</h2>
+                        <p>
+                            Explore the code, follow the work, or start a conversation through GitHub.
+                        </p>
+                    </div>
+                    <a
+                        class="button button-light"
+                        href="https://github.com/klaus-oss"
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        Find me on GitHub <span aria-hidden="true">↗</span>
+                    </a>
                 </div>
             </section>
         </main>
 
         <footer class="site-footer">
-            <div class="container">
-                <p>© <span id="current-year"></p>2026</span> Klaus. Built with HTML, CSS, and JavaScript.</p>
+            <div class="container footer-content">
+                <p>© <span id="current-year">2026</span> Klaus. Built with HTML, CSS, and JavaScript.</p>
+                <a href="#home">Back to top ↑</a>
             </div>
         </footer>
     </body>
