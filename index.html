@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta
+            name="description"
+            content="Klaus's personal portfolio website."
+        >
+        <title>Klaus | Portfolio</title>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container nav-wrapper">
+                <a class="logo" href="#home" aria-label="Klaus home">Klaus<span>.</span></a>
+
+                <button
+                    class="nav-toggle"
+                    id="nav-toggle"
+                    type="button"
+                    aria-controls="site-nav"
+                    aria-expanded="false"
+                >
+                    Menu
+                </button>
+
+                <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a class="nav-link active" href="#home">Home</a></li>
+                        <li><a class="nav-link" href="#about">About</a></li>
+                        <li><a class="nav-link" href="#projects">Projects</a></li>
+                        <li><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero" id="home">
+                <div class="container hero-content">
+                    <p class="eyebrow">Hello, I am</p>
+                    <h1>Klaus.</h1>
+                    <p class="hero-text">
+                        A beginner web developer who enjoys building simple,
+                        useful, and responsive websites.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button" href="#projects">View my work</a>
+                        <a class="button button-secondary" href="#contact">Contact me</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="about">
+                <div class="container about-grid">
+                    <div>
+                        <p class="section-label">About me</p>
+                        <h2>Building clean websites, one project at a time.</h2>
+                    </div>
+                    <div class="about-content">
+                        <p>
+                            I am learning front-end development and creating projects
+                            with HTML, CSS, and JavaScript. I focus on understandable
+                            code, responsive layouts, and good user experiences.
+                        </p>
+                        <p>
+                            When I am not coding, I enjoy exploring new tools and
+                            improving my web development skills.
+                        </p>
+                        <h3>Skills</h3>
+                        <ul class="skill-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section projects-section" id="projects">
+                <div class="container">
+                    <p class="section-label">Projects</p>
+                    <h2>A few things I have built.</h2>
+
+                    <div class="project-grid">
+                        <article class="project-card">
+                            <p class="project-number">01</p>
+                            <h3>Personal Landing Page</h3>
+                            <p>
+                                A responsive landing page with a</h3></p> simple call to action
+                                and clear content sections.
+                            </p>
+                            <p class="project-tools">HTML · CSS</p>
+                            <a
+                                class="project-link"
+                                href="https://github.com/klaus-oss"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                View GitHub
+                            </a>
+                        </article>
+
+                        <article class="project-card">
+                            <p class="project-number">02</p>
+                            <h3>Task List</</h3>h3>
+                            <p></p>
+                                A small task manager that lets users add and remove
+                                items in the browser.
+                            </p>
+                            <p class="project-tools">HTML · CSS · JavaScript</p>
+                            <a
+                                class="project-link"
+                                href="https://github.com/klaus-oss"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                View GitHub
+                            </a>
+                        </article>
+
+                        <article class="project-card">
+                            <p class="project-number">03</p>
+                            <h3></h3>Portfolio Website</h3>
+                            <p>
+                                This personal portfolio website, built from</p> scratch with
+                                basic web technologies.
+                            </p>
+                            <p class="project-tools">HTML · CSS · JavaScript</p>
+                            <a
+                                class="project-link"
+                                href="https://github.com/klaus-oss/portfolio_wdp"
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                View GitHub
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section contact-section" id="contact">
+                <div class="container contact-grid">
+                    <div>
+                        <p class="</div>section-label">Contact</p>
+                        <h2>Let us work</h2> together.</h2>
+                        <p>
+                            Send a</p> message if you have a project, an idea, or simply
+                            want to connect.
+                        </p>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" required>
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+
+                        <button class="button" type="submit">Send message</button>
+                        <p class="form-message" id="form-message" role="status"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>© <span id="current-year"></p>2026</span> Klaus. Built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </footer>
+    </body>
+</html>
