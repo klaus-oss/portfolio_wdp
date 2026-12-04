@@ -154,7 +154,7 @@ a {
     overflow: hidden;
     padding: clamp(5rem, 10vw, 8.5rem) 0 4.5rem;
     color: var(--surface);
-    background-color: var(--ink);
+    background-color: #000000;
     isolation: isolate;
 }
 
