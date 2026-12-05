@@ -531,12 +531,62 @@ a {
 
 .contact-card {
     display: flex;
+    flex-direction: column;
     gap: 2.5rem;
-    align-items: end;
-    justify-content: space-between;
+    align-items: flex-start;
+    justify-content: flex-start;
     padding: clamp(2rem, 6vw, 4.5rem);
     color: var(--surface);
     background-color: var(--ink);
+    border-radius: 1.25rem;
+    box-shadow: 0 2px 16px 0 rgba(0,0,0,0.07);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0 0 0;
+    width: 100%;
+    max-width: 420px;
+}
+.contact-form label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+.contact-form input,
+.contact-form textarea {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    background: #232323;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    resize: vertical;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--accent);
+    border-color: var(--accent);
+}
+.contact-form button {
+    margin-top: 0.5rem;
+    align-self: flex-start;
+}
+.contact-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.contact-links .button {
+    border-radius: 0.5rem;
+    transition: background 0.2s, color 0.2s;
+}
+.contact-links .button:hover {
+    background: var(--accent);
+    color: #fff;
 }
 
 .contact-card .eyebrow {
