@@ -12,6 +12,56 @@ document.addEventListener("DOMContentLoaded", () => {
         currentYear.textContent = new Date().getFullYear();
     }
 
+    const contactForm = document.querySelector("#contact-form");
+    if (contactForm) {
+        const statusMessage = document.querySelector("#form-status");
+        const submitButton = contactForm.querySelector("button[type='submit']");
+
+        contactForm.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            if (!contactForm.reportValidity()) {
+                return;
+            }
+
+            const originalButtonText = submitButton.textContent;
+            submitButton.disabled = true;
+            submitButton.textContent = "Sending…";
+            statusMessage.textContent = "Sending your message…";
+
+            try {
+                const endpoint = contactForm.action.replace(
+                    "https://formsubmit.co/",
+                    "https://formsubmit.co/ajax/"
+                );
+                const payload = Object.fromEntries(new FormData(contactForm).entries());
+                const response = await fetch(endpoint, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        Accept: "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+                const wasAccepted = result.success === true || result.success === "true";
+
+                if (!response.ok || !wasAccepted) {
+                    throw new Error(result.message || "Your message could not be sent. Please try again.");
+                }
+
+                statusMessage.textContent = result.message || "Your message was submitted.";
+                contactForm.reset();
+            } catch (error) {
+                statusMessage.textContent = error.message ||
+                    "Unable to send your message right now. Please try again or use GitHub.";
+            } finally {
+                submitButton.disabled = false;
+                submitButton.textContent = originalButtonText;
+            }
+        });
+    }
+
     const closeNavigation = () => {
         if (!navToggle || !siteNav) {
             return;
