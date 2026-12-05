@@ -270,38 +270,39 @@
             </section>
 
             <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-                <div class="container contact-card">
-                    <div>
-    <p class="eyebrow">Contact</p>
-    <h2 id="contact-title">Let us build something useful.</h2>
-    <p>
-        Want to collaborate, have a question, or just want to say hello? Fill out the form below or reach out via email or GitHub.
-    </p>
+  <div class="container contact-card">
+    <header class="contact-header">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Let’s Connect</h2>
+      <p class="contact-intro">
+        Interested in working together, have a question, or just want to say hello? Fill out the form below or reach out via email or GitHub.
+      </p>
+    </header>
     <form class="contact-form" name="contact" autocomplete="on" novalidate>
-  <div class="form-group">
-    <label for="contact-name">Full Name</label>
-    <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Your full name" />
-    <span class="form-error" id="error-name"></span>
+      <div class="form-group">
+        <label for="contact-name">Full Name</label>
+        <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Your full name" />
+        <span class="form-error" id="error-name"></span>
+      </div>
+      <div class="form-group">
+        <label for="contact-email">Email Address</label>
+        <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@email.com" />
+        <span class="form-error" id="error-email"></span>
+      </div>
+      <div class="form-group">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="4" required placeholder="How can I help you?"></textarea>
+        <span class="form-error" id="error-message"></span>
+      </div>
+      <button type="submit" class="button">Send Message</button>
+      <div class="form-success" id="form-success" style="display:none;">Thank you! Your message has been sent.</div>
+      <p class="privacy-note">Your information is never shared. I’ll respond within 1–2 business days.</p>
+    </form>
+    <div class="contact-links">
+      <a href="mailto:mikyas@example.com" class="button button-light">Email Me</a>
+      <a href="https://github.com/klaus-oss" class="button button-light" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
-  <div class="form-group">
-    <label for="contact-email">Email Address</label>
-    <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@email.com" />
-    <span class="form-error" id="error-email"></span>
-  </div>
-  <div class="form-group">
-    <label for="contact-message">Message</label>
-    <textarea id="contact-message" name="message" rows="4" required placeholder="How can I help you?"></textarea>
-    <span class="form-error" id="error-message"></span>
-  </div>
-  <button type="submit" class="button">Send Message</button>
-  <div class="form-success" id="form-success" style="display:none;">Thank you! Your message has been sent.</div>
-  <p class="privacy-note">Your information is never shared. I’ll respond within 1–2 business days.</p>
-</form>
-<div class="contact-links">
-  <a href="mailto:mikyas@example.com" class="button button-light">Email Me</a>
-  <a href="https://github.com/klaus-oss" class="button button-light" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-</div>
-</div>
                 </div>
             </section>
         </main>
