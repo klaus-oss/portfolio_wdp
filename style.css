@@ -567,7 +567,8 @@ a {
     margin-bottom: 0;
 }
 
-.contact-form {
+/* Removed contact-form styles */
+/* .contact-form {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
@@ -579,7 +580,7 @@ a {
     border-radius: 1rem;
     box-shadow: 0 2px 12px 0 rgba(0,0,0,0.06);
 }
-.form-group {
+/* .form-group {
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
@@ -616,19 +617,19 @@ a {
     font-weight: 700;
     letter-spacing: 0.02em;
 }
-.form-error {
+/* .form-error {
     color: #ff5a5a;
     font-size: 0.95rem;
     min-height: 1.2em;
     margin-bottom: 0.25rem;
 }
-.form-success {
+/* .form-success {
     color: #3ecf8e;
     font-size: 1.05rem;
     margin-top: 1rem;
     font-weight: 600;
 }
-.privacy-note {
+/* .privacy-note {
     font-size: 0.95rem;
     color: #aaa;
     margin-top: 1.5rem;
